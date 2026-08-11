@@ -1,0 +1,9 @@
+[package]
+name = "scholaedu-shared"
+version = "0.1.0"
+edition = "2021"
+description = "Shared types and utilities for ScholaEdu contracts"
+publish = false
+
+[dependencies]
+soroban-sdk = { workspace = true }

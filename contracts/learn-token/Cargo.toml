@@ -1,0 +1,18 @@
+[package]
+name = "learn-token"
+version = "0.1.0"
+edition = "2021"
+description = "SEP-41 fungible token for ScholaEdu rewards"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+soroban-token-sdk = { workspace = true }
+scholaedu-shared = { path = "../../packages/shared" }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+progress-tracker = { path = "../progress-tracker" }
